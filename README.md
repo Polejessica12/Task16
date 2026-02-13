@@ -16,8 +16,5 @@ Support Vector Machine (SVM)
 - Applied GridSearchCV with 5-fold cross validation
 - Compared performance
 
-## Best Parameters
-(mention your output here)
-
 ## Result
 Tuned model performed better than default model.
